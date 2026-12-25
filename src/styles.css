@@ -12,3 +12,45 @@
 .studio-heading h1,.ai-intro h1{margin:12px 0 18px}.studio-heading>p,.ai-intro>p{color:#77717d;font-size:18px;max-width:640px}.studio-actions{display:flex;flex-wrap:wrap;gap:13px;margin:24px 0 40px}.studio-layout{display:grid;grid-template-columns:1.6fr 1fr;gap:23px}.import-panel,.packs-panel,.prompt-panel{background:#fff;border:1px solid #e7e4eb;border-radius:12px;padding:27px;box-shadow:0 4px 0 #17171d0b}.import-panel h2,.packs-panel h2,.prompt-panel h2{font-size:25px;margin-bottom:7px}.import-panel>p,.packs-panel>p,.prompt-header p{font-size:14px;color:#77717d}.import-panel label{display:block;margin:24px 0 9px}.import-panel textarea{width:100%;min-height:335px;padding:17px;border:2px solid #e8e3f0;border-radius:8px;resize:vertical;background:#faf9ff;font:13px/1.6 ui-monospace,Menlo,monospace;color:#2c253e}.import-panel .button{margin-top:14px}.validation-errors,.validation-success{margin-top:24px;border-radius:8px;padding:18px;background:#fff0f0;color:#a12636}.validation-errors p{font-size:13px;margin:9px 0}.validation-success{background:#e9f8ed;color:#176032}.validation-success b{display:flex;align-items:center;gap:8px}.validation-success p{font-size:13px}.empty-packs{text-align:center;padding:70px 10px;background:#f7f4fa;border-radius:9px;margin-top:25px;color:#6d6480}.empty-packs svg{color:#6553a1}.empty-packs h3{margin:12px 0 4px}.empty-packs p{font-size:13px}.pack-item{border-bottom:1px solid #e9e5eb;padding:16px 0;display:flex;justify-content:space-between;align-items:center}.pack-item small{display:block;color:#817c87;font-size:12px;margin-top:5px}.pack-note{display:flex;gap:10px;align-items:flex-start;color:#77717d;font-size:12px;margin-top:24px}
 .ai-intro{max-width:780px}.ai-icon{width:63px;height:63px;display:grid;place-items:center;background:#ece5ff;border-radius:16px;color:#5030c0;margin-bottom:27px}.ai-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:45px 0}.ai-steps>div{border-top:4px solid #5231c8;padding-top:17px}.ai-steps span{color:#6240cd;font-size:12px;font-weight:900}.ai-steps h3{font-size:23px;margin:10px 0 5px}.ai-steps p{font-size:14px;color:#77717d}.prompt-header{display:flex;align-items:center;justify-content:space-between;gap:20px}.prompt-panel pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.7 ui-monospace,Menlo,monospace;background:#f6f4fa;border-radius:8px;border:1px solid #e7e2ef;padding:22px;max-height:350px;overflow:auto}.ai-footer{margin-top:24px}
 @media(max-width:980px){.hero-art{right:-60px;opacity:.4}.game-grid{grid-template-columns:repeat(2,1fr)}.game-card:last-child{grid-column:span 2}.game-detail{padding:35px}.art-large{width:280px}.studio-layout{grid-template-columns:1fr}.hero-content{max-width:590px}}@media(max-width:650px){.topbar{height:67px;padding:0 17px}.brand{font-size:22px}.brand-mark{width:30px;height:30px;font-size:20px}.topbar-actions{gap:8px}.top-link{font-size:11px;padding:7px}.topbar-actions .top-link:first-child{display:none}.home-hero{padding:65px 25px;min-height:470px}.home-hero h1{font-size:clamp(2.8rem,10vw,4rem)}.home-hero p{font-size:16px}.hero-art{opacity:.15;right:-110px}.hero-actions{flex-direction:column;align-items:stretch}.games-section{padding:54px 18px 70px}.section-heading{display:block}.section-heading p{font-size:13px;margin-top:13px}.game-grid{grid-template-columns:1fr;gap:20px}.game-card:last-child{grid-column:auto}.game-art-wrap{height:190px}.game-bottom{padding:18px}.cta-strip{flex-direction:column;align-items:flex-start;padding:35px 23px}.footer{flex-direction:column;align-items:flex-start;gap:9px;padding:25px 20px}.detail-page,.studio-page,.ai-page{padding:24px 17px 60px}.game-detail{padding:32px 23px;display:block;min-height:0}.detail-copy h1{font-size:3.1rem}.art-large{height:160px;width:100%;margin-top:15px}.host-instructions{grid-template-columns:1fr;padding-top:36px;gap:17px}.game-preview{padding:18px 12px 40px}.game-top{font-size:9px}.preview-content{margin:32px auto}.question-panel{padding:25px 15px;min-height:140px}.answer-tile{padding:16px 12px;font-size:14px;gap:11px;min-height:95px}.answer-tile svg{width:25px;flex-shrink:0}.studio-heading h1,.ai-intro h1{font-size:3.4rem}.import-panel,.packs-panel,.prompt-panel{padding:18px}.ai-steps{grid-template-columns:1fr;gap:14px}.prompt-header{display:block}.prompt-header button{margin-top:9px}.join-form{padding:20px}.preview-buttons{flex-wrap:wrap}}
+
+/* MPlace Live play-first homepage */
+.kahoot-home{background:#f5f4f8;min-height:70dvh}
+.kahoot-home-entry{min-height:535px;background:#4824b7;color:#fff;position:relative;display:grid;place-items:center;isolation:isolate;overflow:hidden;padding:62px 18px 80px}
+.kahoot-entry-inner{position:relative;z-index:2;max-width:475px;width:100%;text-align:center}
+.kahoot-home-overline{font-size:13px;font-weight:900;letter-spacing:4px;color:#f7df7f}
+.kahoot-home-entry h1{font-size:clamp(3.5rem,8vw,6.5rem);line-height:1.06;letter-spacing:-.065em;margin:13px auto 10px}
+.kahoot-home-entry h1 span{color:#f9d64b}.kahoot-home-entry p{font-size:19px;font-weight:650;color:#eee6ff;margin:0 0 28px}
+.kahoot-pin-form{background:#fff;color:#191720;width:min(100%,340px);padding:19px;border-radius:8px;box-shadow:0 8px 0 #2f1587;display:flex;flex-direction:column;gap:12px;margin:0 auto}
+.kahoot-pin-form label{font-size:11px;font-weight:900;color:#675c75;letter-spacing:1.8px;text-align:left}
+.kahoot-pin-form input{border:2px solid #d9d3e4;border-radius:5px;padding:13px 10px;text-align:center;letter-spacing:8px;font-weight:900;font-size:30px;color:#272233;width:100%}
+.kahoot-pin-form input::placeholder{color:#c3bdcc}.kahoot-pin-form button{background:#22202a;min-height:55px;justify-content:center;font-size:18px}
+.kahoot-home-small{display:block;font-size:12px;font-weight:700;color:#e9dcff;margin-top:20px}
+.kahoot-home-decor{position:absolute;pointer-events:none;opacity:.24;z-index:1}
+.kahoot-decor-one{width:230px;height:230px;border:48px solid #c9b8ff;border-radius:50%;top:-105px;left:-80px}
+.kahoot-decor-two{width:220px;height:220px;background:#bba8f7;transform:rotate(34deg);right:-110px;bottom:-115px}
+.kahoot-decor-three{width:98px;height:98px;border:28px solid #fee16e;border-radius:50%;right:17%;top:16%}
+.kahoot-home-library{max-width:1260px;margin:0 auto;padding:60px 28px 78px}
+.kahoot-library-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:15px;margin-bottom:23px}
+.kahoot-library-heading span{font-size:12px;font-weight:900;letter-spacing:2px;color:#5132ba}
+.kahoot-library-heading h2{font-size:clamp(2rem,4vw,3.1rem);margin:7px 0 0}
+.kahoot-studio-link{border:0;background:transparent;font-size:14px;font-weight:900;color:#4729ac;display:inline-flex;gap:8px;align-items:center;padding:12px 0}
+.kahoot-library-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.kahoot-library-grid .game-card{border-radius:7px;box-shadow:0 4px 0 #17132018}
+.kahoot-library-grid .game-art-wrap{height:170px}
+.kahoot-library-grid .game-art{max-height:170px}
+.kahoot-library-grid .game-bottom{padding:20px}
+.kahoot-library-grid .game-bottom h3{font-size:26px}
+.kahoot-library-grid .game-arrow{background:#e9e4fa}
+.kahoot-create-row{display:flex;align-items:center;gap:18px;margin-top:35px;padding:22px 24px;background:#fff;border:1px solid #e5e0ee;border-radius:8px}
+.kahoot-create-symbol{width:50px;height:50px;background:#e8e1fd;border-radius:9px;color:#5135b7;display:grid;place-items:center;flex-shrink:0}
+.kahoot-create-row>div:nth-child(2){flex:1}
+.kahoot-create-row strong{font-size:20px;font-weight:900}
+.kahoot-create-row p{font-size:14px;margin:4px 0 0;color:#6a6278}
+.page-join .join-page{background:#4824b7}
+.page-join .join-panel h1{font-size:clamp(2.8rem,6vw,4.3rem);text-align:center}
+.page-join .join-panel>p{text-align:center}
+.page-join .join-form{box-shadow:0 8px 0 #2f1587}
+.page-join .join-form label{color:#675c75}
+.page-join .join-form .button{background:#22202a}
+@media(max-width:760px){.kahoot-home-entry{min-height:490px}.kahoot-library-grid{grid-template-columns:1fr 1fr}.kahoot-library-grid .game-card:last-child{grid-column:span 2}.kahoot-create-row{flex-wrap:wrap}.kahoot-create-row .button{width:100%}}
+@media(max-width:570px){.kahoot-home-entry{padding:58px 17px 65px;min-height:460px}.kahoot-home-entry h1{font-size:clamp(3.1rem,13vw,4.3rem)}.kahoot-home-entry p{font-size:16px}.kahoot-home-library{padding:39px 15px 55px}.kahoot-library-heading{display:block}.kahoot-library-heading h2{font-size:2.1rem}.kahoot-library-grid{grid-template-columns:1fr}.kahoot-library-grid .game-card:last-child{grid-column:auto}.kahoot-library-grid .game-art-wrap{height:157px}.kahoot-library-grid .game-bottom{padding:16px 20px}.kahoot-create-row{padding:17px;gap:13px}.kahoot-create-row strong{font-size:17px}.kahoot-create-row p{font-size:12px}.kahoot-decor-three{right:-27px;top:50px}}
