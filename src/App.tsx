@@ -1,12 +1,11 @@
 import { useEffect,useState } from 'react';
-import {ArrowLeft, ArrowRight, Check, ChevronRight, Clipboard, Code2, FileJson, Gamepad2, HelpCircle, Lock, Menu, Plus, Settings2, Share2, ShieldCheck, Sparkles, Volume2, VolumeX, X} from 'lucide-react';
+import {ArrowLeft, ArrowRight, Check, ChevronRight, Clipboard, Code2, FileJson, ShieldCheck, Sparkles, Volume2, VolumeX} from 'lucide-react';
 import { aiInstructions,examplePack,parsePack,type GameType,type Pack } from './lib/game';
 
 type Page='home'|'join'|'host'|'studio'|'ai'|'game';
 const examples:Record<GameType,string>={quiz:'Quiz Show',closest:'Closest Wins',impostor:'The Impostor'};
 const gameDescriptions:Record<GameType,string>={quiz:'Fast questions. Big points. One winner.',closest:'Make your guess. Get closer than everyone else.',impostor:'Everyone knows the word. Except one of you.'};
 const gameStyles:Record<GameType,string>={quiz:'quiz',closest:'closest',impostor:'impostor'};
-const SAMPLE_PIN='';
 function App(){
  const [page,setPage]=useState<Page>('home');const [selectedGame,setSelectedGame]=useState<GameType>('quiz');
  const [code,setCode]=useState('');const [name,setName]=useState('');const [error,setError]=useState('');
