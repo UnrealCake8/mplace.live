@@ -39,7 +39,6 @@ export default function LiveRoom({session,onExit}:{session:RoomSession;onExit:()
  const myName=room?.players.find(p=>p.id===room.self?.id)?.nickname;
  const answered=room?.players.filter(p=>p.answered).length||0;
  const question=room?.question;
- const showAnswer=room?.status==='results'||room?.status==='finished';
  const gameTitle=room?.game==='quiz'?'Quiz Show':room?.game==='closest'?'Closest Wins':'The Impostor';
  const fullScreen=()=>{const e=document.querySelector('.live-room') as HTMLElement|null;if(e?.requestFullscreen)e.requestFullscreen().catch(()=>{});};
  return <main className={'live-room live-state-'+(room?.status||'loading')+' '+(host?'live-is-host':'live-is-player')}>

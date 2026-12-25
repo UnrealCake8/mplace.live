@@ -1,5 +1,5 @@
 import { useEffect,useState } from 'react';
-import {ArrowLeft, ArrowRight, Check, ChevronRight, Clipboard, Code2, FileJson, ShieldCheck, Sparkles, Volume2, VolumeX} from 'lucide-react';
+import {ArrowLeft, ArrowRight, Check, Clipboard, Code2, FileJson, ShieldCheck, Sparkles, Volume2, VolumeX} from 'lucide-react';
 import { aiInstructions,examplePack,parsePack,type GameType,type Pack } from './lib/game';
 import LiveRoom from './LiveRoom';
 import {createRoom,joinRoom,restoreSession,persistSession,liveConfigured,type RoomSession} from './lib/live';
